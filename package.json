@@ -2,7 +2,7 @@
   "name": "dsh-strata-dock",
   "version": "0.1.0",
   "private": true,
-  "description": "Strata 引擎底栏：主机 CPU/内存/显卡 + 引擎预填充/解码/队列/KV 复用的实时状态条。",
+  "description": "Strata 引擎底栏：输入框下方实时显示主机 CPU/内存/显卡读数与引擎阶段、解码速度、TTFT、预填速度（详情面板含提示词缓存复用等指标）。",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
